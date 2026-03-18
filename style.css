@@ -1,0 +1,51 @@
+body {
+  background: #0f172a;
+  color: white;
+  text-align: center;
+  font-family: sans-serif;
+}
+
+h1 {
+  margin: 10px;
+}
+
+.answer {
+  margin: 20px;
+}
+
+.answer img {
+  width: 120px;
+  border-radius: 10px;
+  border: 3px solid yellow;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(6, 100px);
+  gap: 10px;
+  justify-content: center;
+}
+
+.card {
+  position: relative;
+  cursor: pointer;
+}
+
+.card img {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.card.dead {
+  opacity: 0.25;
+}
+
+.card.dead::after {
+  content: "❌";
+  position: absolute;
+  font-size: 30px;
+  top: 30px;
+  left: 30px;
+}
